@@ -1,4 +1,4 @@
-# trabajoGSASD — Caso práctico: GitHub + jsDelivr
+# cdn-asset-streaming-demo — Caso práctico: GitHub + jsDelivr
 
 Caso práctico de la asignatura **Gestión de Sistemas de Archivos y Servicios Distribuidos (GSASD)** sobre el streaming de activos digitales en aplicaciones distribuidas mediante almacenamiento remoto y caching distribuido.
 
@@ -15,7 +15,7 @@ Dentro de esta arquitectura de streaming de activos digitales y caching distribu
 
 ```mermaid
 flowchart LR
-    A["Almacén de activos / Origin (GitHub: i22sagus/trabajoGSASD)"] --> B["CDN / Caché distribuido (jsDelivr)"]
+    A["Almacén de activos / Origin (GitHub: i22sagus/cdn-asset-streaming-demo)"] --> B["CDN / Caché distribuido (jsDelivr)"]
     B --> C["Usuario final (Navegador o aplicación)"]
 ```
 
@@ -28,7 +28,7 @@ flowchart LR
 El caso práctico se ha construido en los siguientes pasos:
 
 1. **Creación de un repositorio público en GitHub**
-   - Se creó el repositorio `trabajoGSASD` bajo la cuenta `i22sagus` con visibilidad **pública** (`Public`), requisito necesario para que jsDelivr pueda acceder a sus archivos.
+   - Se creó el repositorio `cdn-asset-streaming-demo` bajo la cuenta `i22sagus` con visibilidad **pública** (`Public`), requisito necesario para que jsDelivr pueda acceder a sus archivos.
    - Se estableció como descripción: *"Este repositorio será utilizado para servir diferentes activos mediante jsDelivr."*
 
 2. **Subida de los activos digitales al repositorio**
@@ -57,10 +57,10 @@ Para solicitar cualquiera de los archivos almacenados en el repositorio a travé
 https://cdn.jsdelivr.net/gh/USUARIO/REPOSITORIO@RAMA/RUTA_DEL_ARCHIVO
 ```
 
-Aplicado a este repositorio (`i22sagus/trabajoGSASD`, rama `main`):
+Aplicado a este repositorio (`i22sagus/cdn-asset-streaming-demo`, rama `main`):
 
 ```text
-https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/RUTA_DEL_ARCHIVO
+https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/RUTA_DEL_ARCHIVO
 ```
 
 ### 2. Ejemplos de uso paso a paso
@@ -71,18 +71,18 @@ A continuación se muestra cómo acceder a cada tipo de activo disponible en el 
 
 - **Ejemplo (`Paisaje2.jpg`):**
   ```text
-  https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Paisaje2.jpg
+  https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/Paisaje2.jpg
   ```
 - **Resultado:** al abrir el enlace en el navegador, jsDelivr entrega y muestra directamente la imagen solicitada.
 - **Otras imágenes disponibles:**
-  - `Paisaje1.jpg`: `https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Paisaje1.jpg`
-  - `Paisaje3.jpg`: `https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Paisaje3.jpg`
+  - `Paisaje1.jpg`: `https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/Paisaje1.jpg`
+  - `Paisaje3.jpg`: `https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/Paisaje3.jpg`
 
 #### Modelo 3D (`low-poly_truck_car_drifter.glb`)
 
 - **URL CDN:**
   ```text
-  https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/low-poly_truck_car_drifter.glb
+  https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/low-poly_truck_car_drifter.glb
   ```
 - **Resultado:** dado que el navegador y la CDN no renderizan directamente este formato en pantalla, al entrar en el enlace el archivo `.glb` se **descarga automáticamente**. Una vez descargado, puede abrirse y visualizarse con cualquier aplicación compatible con modelos 3D en formato glTF/GLB (por ejemplo, **Blender**).
 
@@ -90,7 +90,7 @@ A continuación se muestra cómo acceder a cada tipo de activo disponible en el 
 
 - **URL CDN:**
   ```text
-  https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Parkour.mp4
+  https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/Parkour.mp4
   ```
 - **Resultado:** al acceder al enlace desde el navegador, el vídeo se **reproduce y visualiza directamente** desde la propia URL servida por la CDN.
 
@@ -98,11 +98,11 @@ A continuación se muestra cómo acceder a cada tipo de activo disponible en el 
 
 | Activo | URL en jsDelivr | Comportamiento en navegador |
 | --- | --- | --- |
-| `Paisaje1.jpg` | https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Paisaje1.jpg | Visualización directa de la imagen |
-| `Paisaje2.jpg` | https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Paisaje2.jpg | Visualización directa de la imagen |
-| `Paisaje3.jpg` | https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Paisaje3.jpg | Visualización directa de la imagen |
-| `low-poly_truck_car_drifter.glb` | https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/low-poly_truck_car_drifter.glb | Descarga automática (abrir en Blender u otro visor 3D) |
-| `Parkour.mp4` | https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Parkour.mp4 | Reproducción directa del vídeo |
+| `Paisaje1.jpg` | https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/Paisaje1.jpg | Visualización directa de la imagen |
+| `Paisaje2.jpg` | https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/Paisaje2.jpg | Visualización directa de la imagen |
+| `Paisaje3.jpg` | https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/Paisaje3.jpg | Visualización directa de la imagen |
+| `low-poly_truck_car_drifter.glb` | https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/low-poly_truck_car_drifter.glb | Descarga automática (abrir en Blender u otro visor 3D) |
+| `Parkour.mp4` | https://cdn.jsdelivr.net/gh/i22sagus/cdn-asset-streaming-demo@main/Parkour.mp4 | Reproducción directa del vídeo |
 
 ### 4. Requisitos y recomendaciones de uso
 
