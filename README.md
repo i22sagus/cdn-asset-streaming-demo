@@ -1,14 +1,14 @@
 # trabajoGSASD — Caso práctico: GitHub + jsDelivr
 
-Repositorio del caso práctico de la asignatura **Gestión de Sistemas de Archivos y Servicios Distribuidos (GSASD)**, correspondiente al trabajo *"Streaming de activos digitales en aplicaciones distribuidas y su dependencia de almacenamiento de objetos + caching distribuido"*.
+Caso práctico de la asignatura **Gestión de Sistemas de Archivos y Servicios Distribuidos (GSASD)** sobre el streaming de activos digitales en aplicaciones distribuidas mediante almacenamiento remoto y caching distribuido.
 
 ---
 
 ## ¿Cuál es su función?
 
-La función de este repositorio es demostrar de forma práctica cómo **almacenar y servir distintos tipos de activos digitales** (imágenes, vídeo y modelos 3D) mediante la combinación de un repositorio de **GitHub** y la CDN (*Content Delivery Network*) gratuita y de código abierto **jsDelivr**.
+La función de este repositorio es demostrar de forma práctica cómo **almacenar y servir distintos tipos de activos digitales** (imágenes, vídeo y modelos 3D) combinando un repositorio de **GitHub** con la CDN (*Content Delivery Network*) gratuita y de código abierto **jsDelivr**.
 
-Dentro del flujo de streaming de activos digitales y caching distribuido descrito en la documentación del trabajo:
+Dentro de esta arquitectura de streaming de activos digitales y caching distribuido:
 
 - **GitHub** actúa como el **almacén de activos / origen (*Origin*)**, donde se guardan las versiones originales de los archivos.
 - **jsDelivr** actúa como la capa de **CDN y caché distribuido (*Edge Cache*)**, replicando temporalmente los recursos en servidores repartidos geográficamente para acercarlos al usuario final, reducir la latencia y evitar saturar el servidor de origen.
@@ -25,7 +25,7 @@ flowchart LR
 
 ## ¿Cómo se ha hecho?
 
-Siguiendo paso a paso la **Sección 5 (*Caso práctico: GitHub + jsDelivr*)** de la documentación, el repositorio se ha construido de la siguiente manera:
+El caso práctico se ha construido en los siguientes pasos:
 
 1. **Creación de un repositorio público en GitHub**
    - Se creó el repositorio `trabajoGSASD` bajo la cuenta `i22sagus` con visibilidad **pública** (`Public`), requisito necesario para que jsDelivr pueda acceder a sus archivos.
@@ -65,11 +65,11 @@ https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/RUTA_DEL_ARCHIVO
 
 ### 2. Ejemplos de uso paso a paso
 
-A continuación se muestran las pruebas descritas en el caso práctico con cada tipo de activo disponible en el repositorio:
+A continuación se muestra cómo acceder a cada tipo de activo disponible en el repositorio:
 
 #### Imágenes (`Paisaje2.jpg`, `Paisaje1.jpg` y `Paisaje3.jpg`)
 
-- **Ejemplo principal del caso práctico (`Paisaje2.jpg`):**
+- **Ejemplo (`Paisaje2.jpg`):**
   ```text
   https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/Paisaje2.jpg
   ```
@@ -84,7 +84,7 @@ A continuación se muestran las pruebas descritas en el caso práctico con cada 
   ```text
   https://cdn.jsdelivr.net/gh/i22sagus/trabajoGSASD@main/low-poly_truck_car_drifter.glb
   ```
-- **Resultado:** dado que el navegador y la CDN no renderizan directamente este formato en pantalla, al entrar en el enlace el archivo `.glb` se **descarga automáticamente**. Una vez descargado, puede abrirse y visualizarse con cualquier aplicación compatible con modelos 3D en formato glTF/GLB (por ejemplo, **Blender**, utilizado en la demostración del documento).
+- **Resultado:** dado que el navegador y la CDN no renderizan directamente este formato en pantalla, al entrar en el enlace el archivo `.glb` se **descarga automáticamente**. Una vez descargado, puede abrirse y visualizarse con cualquier aplicación compatible con modelos 3D en formato glTF/GLB (por ejemplo, **Blender**).
 
 #### Vídeo (`Parkour.mp4`)
 
@@ -115,5 +115,5 @@ A continuación se muestran las pruebas descritas en el caso práctico con cada 
 ## Información del proyecto
 
 - **Asignatura:** Gestión de Sistemas de Archivos y Servicios Distribuidos (GSASD) — Escuela Politécnica Superior de Córdoba (EPSC, Universidad de Córdoba)
-- **Trabajo:** *Streaming de activos digitales en aplicaciones distribuidas y su dependencia de almacenamiento de objetos + caching distribuido* (Sección 5: *Caso práctico: GitHub + jsDelivr*)
+- **Temática:** *Streaming de activos digitales en aplicaciones distribuidas y su dependencia de almacenamiento de objetos + caching distribuido*
 - **Autor:** Sergio Sampedro Guerrero (`i22sagus@uco.es`)
